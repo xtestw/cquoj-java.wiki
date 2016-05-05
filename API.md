@@ -3,11 +3,12 @@
 url: /user/login
 
 request param:
-
-- username  string
-- password  string
-- cksave    int
-- login     string
+|  name    | type   |     |
+|----------|--------|-----|
+| username | string |     |
+| password | string |     |
+| cksave   | int    |     |
+| login    | string |     |
 
 response param:
 
