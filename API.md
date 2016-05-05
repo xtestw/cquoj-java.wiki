@@ -13,5 +13,8 @@ request param:
 
 response param:
 
-- code int       1->success/0->failed
-- msg  string    "No Such User!"/"Wrong password!"/"Success..." 
+
+| name          | type          |       |
+| ------------- |:-------------:| -----:|
+|  code         | int           |  1->success/0->failed|
+| msg           | string        |"No Such User!"/"Wrong password!"/"Success..." |
