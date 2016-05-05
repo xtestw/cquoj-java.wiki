@@ -3,18 +3,12 @@
 url: /user/login
 
 request param:
-|  name    | type   |     |
-|----------|--------|-----|
-| username | string |     |
-| password | string |     |
-| cksave   | int    |     |
-| login    | string |     |
-
-| Tables        | Are           | Cool  |
+| name          | type          |       |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| username      | string        |       |
+| password      | string        |       |
+| cksave        | int           |       |
+| login         | string        |       |
 
 response param:
 
