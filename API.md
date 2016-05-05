@@ -1,0 +1,15 @@
+##About User
+### login
+url: /user/login
+
+request param:
+
+- username  string
+- password  string
+- cksave    int
+- login     string
+
+response param:
+
+- code int       1->success/0->failed
+- msg  string    "No Such User!"/"Wrong password!"/"Success..." 
